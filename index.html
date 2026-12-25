@@ -43,6 +43,10 @@
   h2{font-family:var(--disp);font-weight:600;font-size:clamp(28px,4vw,42px);letter-spacing:-0.03em;line-height:1.02}
   .prose p{margin-bottom:18px;max-width:64ch;color:#283041}
   .prose p:last-child{margin-bottom:0}
+  .prose p a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(140,45,45,0.35)}
+  .prose p a:hover{border-bottom-color:var(--accent)}
+  .rlist{margin:14px 0 0;padding-left:20px;max-width:64ch}
+  .rlist li{margin-bottom:7px;color:#283041;line-height:1.5}
   .subhead{font-family:var(--mono);font-size:12.5px;letter-spacing:0.06em;text-transform:uppercase;color:var(--ink-soft);margin:34px 0 4px;padding-bottom:10px;border-bottom:1px solid var(--line)}
   .desc{font-size:14px;color:var(--ink-soft);font-style:italic;margin:2px 0 6px;line-height:1.45}
   .bio-grid{display:grid;grid-template-columns:300px 1fr;gap:42px;align-items:start}
@@ -184,16 +188,19 @@ const C={
     ax:{axLeft:"Izquierda",axRight:"Derecha",axTop:"Autoritario",axBot:"Libertario"},
     sections:{
       bio:{tick:"x: bio",title:"Bio",photo:true,blocks:[
-        {t:"p",v:"¡Hola! Me llamo Enrique Prada. Soy investigador predoctoral en ciencia política en el grupo <b>Democracy, Elections and Citizenship (DEC)</b> del Departamento de Ciencia Política de la <b>Universitat Autònoma de Barcelona</b>. En mi tesis, estudio los discursos y estrategias de los partidos políticos en torno a diferentes derechos democráticos, y en general la competición partidista en el contexto actual de retroceso democrático. También estudio cómo los discursos de los partidos en relación a la democracia influyen en la opinión pública, y las actitudes de la ciudadanía ante el derecho a la protesta."}
+        {t:"p",v:"¡Hola! Me llamo Enrique. Soy investigador predoctoral en ciencia política en el grupo de investigación <a href='https://webs.uab.cat/grdec/' target='_blank' rel='noopener'><b>Democracy, Elections and Citizenship (DEC)</b></a>, del Departamento de Ciencia Política de la <b>Universitat Autònoma de Barcelona</b>."},
+        {t:"p",v:"En mi tesis, estudio los discursos y estrategias de los partidos políticos en torno a diferentes derechos democráticos, y en general la competición partidista en el contexto actual de retroceso democrático. También estudio cómo los discursos de los partidos sobre la democracia influyen en la opinión pública, y las actitudes de la ciudadanía ante el derecho a la protesta."},
+        {t:"p",v:"Mi investigación se ha publicado en <a href='https://doi.org/10.1177/00104140251414013' target='_blank' rel='noopener'>Comparative Political Studies</a> y en el <a href='https://doi.org/10.1111/1475-6765.70021' target='_blank' rel='noopener'>European Journal of Political Research</a>."}
       ]},
       research:{tick:"x: research",title:"Investigación",blocks:[
-        {t:"p",v:"Mi investigación se sitúa en la intersección entre el comportamiento de los partidos y la opinión pública. Trabajo con datos de encuesta (incluyendo experimentos de encuesta), discursos de partidos políticos, y encuestas a expertos."},
+        {t:"p",v:"Mi investigación se centra en la competición entre partidos, la opinión pública y el comportamiento político. Trabajo con datos de encuesta (incluyendo experimentos de encuesta), discursos de partidos políticos, y encuestas a expertos. Me interesan:"},
+        {t:"ul",v:["Los determinantes de las posiciones de los partidos sobre diferentes derechos e instituciones democráticos.","Cómo los partidos defienden y cuestionan los derechos e instituciones democráticos.","La dimensionalidad del espacio político en los países europeos.","El compromiso de la ciudadanía con la democracia.","El apoyo y la oposición de la ciudadanía al derecho a la protesta."]},
         {t:"split",
           left:[
             {t:"subhead",v:"Publicaciones"},
-            {t:"pubs",v:[P("winners","con D. Tomic, S. Ferrer y E. Hernández."),P("value","con E. Hernández y D. Tomic.")]},
+            {t:"pubs",v:[P("winners","con D. Tomic, S. Ferrer y E. Hernández."),P("value","con S. Ferrer, E. Hernández y D. Tomic.")]},
             {t:"subhead",v:"Working papers"},
-            {t:"wps",v:[{wt:"Disputing Democracy: Asymmetric Polarization and Authoritarianism in Party Systems.",wa:""},{wt:"The Boundaries of Dissent: Understanding Public Willingness to Curtail the Right to Protest.",wa:"con E. Hernández, D. Tomic y S. Ferrer.",st:"review"},{wt:"Defending Democracy Under Partisan Competition: Evidence from a Conjoint Experiment.",wa:""}]},
+            {t:"wps",v:[{wt:"Disputing Democracy: Asymmetric Polarization and Authoritarianism in Party Systems.",wa:"",st:"review"},{wt:"The Boundaries of Dissent: Understanding Public Willingness to Curtail the Right to Protest.",wa:"con E. Hernández, D. Tomic y S. Ferrer.",st:"review"},{wt:"The Party is Over: Exploring Public Support for Party Bans.",wa:"",st:"review"},{wt:"The Electoral Appeal of Democratic Defense Strategies.",wa:""},{wt:"The Emergence and Contours of the Democratic Divide in Europe.",wa:""}]},
             {t:"subhead",v:"Publicaciones pasadas"},
             {t:"desc",v:"Publicaciones en las que colaboré como técnico de apoyo a la investigación antes de empezar mi doctorado."},
             {t:"pubs",v:[P("fact","con D. Catalán-Matamoros y A. Langbecker."),P("debate","con A. Langbecker y D. Catalán-Matamoros.")]}
@@ -205,6 +212,7 @@ const C={
       ]},
       teaching:{tick:"x: teaching",title:"Docencia",blocks:[
         {t:"courses",v:[
+          {yr:"2026-2027",inst:"Universitat Autònoma de Barcelona",cs:["Análisis Electoral","Ciencia Política (3 seminarios)","Instituciones y Política de la Unión Europea (3 seminarios)"]},
           {yr:"2025-2026",inst:"Universitat Autònoma de Barcelona",cs:["Análisis Electoral","Ciencia Política (2 seminarios)","Metodología de la Ciencia Política (impartida en inglés)"]},
           {yr:"2024-2025",inst:"Universitat Autònoma de Barcelona",cs:["Metodología de la Ciencia Política (impartida en inglés)","Análisis Electoral"]},
           {yr:"2018, 2019",inst:"Universidad Carlos III de Madrid",cs:["Sociología Urbana (2 sesiones)"]}
@@ -245,16 +253,19 @@ const C={
     ax:{axLeft:"Left",axRight:"Right",axTop:"Authoritarian",axBot:"Libertarian"},
     sections:{
       bio:{tick:"x: bio",title:"Bio",photo:true,blocks:[
-        {t:"p",v:"Hi! My name is Enrique Prada. I'm a PhD researcher in political science at the <b>Democracy, Elections and Citizenship (DEC)</b> group, Department of Political Science, <b>Universitat Autònoma de Barcelona</b>. In my dissertation, I study the discourses and strategies of political parties around different democratic rights, and more broadly party competition in the current context of democratic backsliding. I also study how parties' discourses about democracy shape public opinion, and citizens' attitudes toward the right to protest."}
+        {t:"p",v:"Hi! My name is Enrique. I'm a PhD researcher in political science at the <a href='https://webs.uab.cat/grdec/' target='_blank' rel='noopener'><b>Democracy, Elections and Citizenship (DEC)</b></a> research group, Department of Political Science, <b>Universitat Autònoma de Barcelona</b>."},
+        {t:"p",v:"In my dissertation, I study the discourses and strategies of political parties around different democratic rights, and more broadly party competition in the current context of democratic backsliding. I also study how parties' discourses about democracy shape public opinion, and citizens' attitudes toward the right to protest."},
+        {t:"p",v:"My research has been published in <a href='https://doi.org/10.1177/00104140251414013' target='_blank' rel='noopener'>Comparative Political Studies</a> and the <a href='https://doi.org/10.1111/1475-6765.70021' target='_blank' rel='noopener'>European Journal of Political Research</a>."}
       ]},
       research:{tick:"x: research",title:"Research",blocks:[
-        {t:"p",v:"My research sits at the intersection of party behavior and public opinion. I work with survey data (including survey experiments), political party discourse, and expert surveys."},
+        {t:"p",v:"My research focuses on party competition, public opinion, and political behavior. I work with survey data (including survey experiments), political party discourse, and expert surveys. I'm interested in:"},
+        {t:"ul",v:["The determinants of parties' positions on democratic rights and institutions.","How parties defend and challenge democratic rights and institutions.","The dimensionality of the political space in European countries.","Citizens' commitment to democracy.","Citizens' support for and opposition to the right to protest."]},
         {t:"split",
           left:[
             {t:"subhead",v:"Publications"},
-            {t:"pubs",v:[P("winners","with D. Tomic, S. Ferrer, and E. Hernández."),P("value","with E. Hernández and D. Tomic.")]},
+            {t:"pubs",v:[P("winners","with D. Tomic, S. Ferrer, and E. Hernández."),P("value","with S. Ferrer, E. Hernández, and D. Tomic.")]},
             {t:"subhead",v:"Working papers"},
-            {t:"wps",v:[{wt:"Disputing Democracy: Asymmetric Polarization and Authoritarianism in Party Systems.",wa:""},{wt:"The Boundaries of Dissent: Understanding Public Willingness to Curtail the Right to Protest.",wa:"with E. Hernández, D. Tomic, and S. Ferrer.",st:"review"},{wt:"Defending Democracy Under Partisan Competition: Evidence from a Conjoint Experiment.",wa:""}]},
+            {t:"wps",v:[{wt:"Disputing Democracy: Asymmetric Polarization and Authoritarianism in Party Systems.",wa:"",st:"review"},{wt:"The Boundaries of Dissent: Understanding Public Willingness to Curtail the Right to Protest.",wa:"with E. Hernández, D. Tomic, and S. Ferrer.",st:"review"},{wt:"The Party is Over: Exploring Public Support for Party Bans.",wa:"",st:"review"},{wt:"The Electoral Appeal of Democratic Defense Strategies.",wa:""},{wt:"The Emergence and Contours of the Democratic Divide in Europe.",wa:""}]},
             {t:"subhead",v:"Earlier publications"},
             {t:"desc",v:"Publications I contributed to as a Research Assistant before starting my PhD."},
             {t:"pubs",v:[P("fact","with D. Catalán-Matamoros and A. Langbecker."),P("debate","with A. Langbecker and D. Catalán-Matamoros.")]}
@@ -266,6 +277,7 @@ const C={
       ]},
       teaching:{tick:"x: teaching",title:"Teaching",blocks:[
         {t:"courses",v:[
+          {yr:"2026-2027",inst:"Universitat Autònoma de Barcelona",cs:["Electoral Analysis","Political Science (3 seminars)","European Union Institutions and Politics (3 seminars)"]},
           {yr:"2025-2026",inst:"Universitat Autònoma de Barcelona",cs:["Electoral Analysis","Political Science (2 seminars)","Political Research Methods (taught in English)"]},
           {yr:"2024-2025",inst:"Universitat Autònoma de Barcelona",cs:["Political Research Methods (taught in English)","Electoral Analysis"]},
           {yr:"2018, 2019",inst:"Universidad Carlos III de Madrid",cs:["Urban Sociology (2 sessions)"]}
@@ -304,6 +316,7 @@ const ORDER=["bio","research","teaching","cv","outreach"];
 let lang="en",active="bio";
 function blockHTML(b){
   if(b.t==="p")return `<p>${b.v}</p>`;
+  if(b.t==="ul")return `<ul class="rlist">`+b.v.map(x=>`<li>${x}</li>`).join("")+`</ul>`;
   if(b.t==="subhead")return `<div class="subhead">${b.v}</div>`;
   if(b.t==="desc")return `<p class="desc">${b.v}</p>`;
   if(b.t==="todo")return `<div class="todo"><b>${C[lang].todoTag}</b>${b.v}</div>`;
@@ -342,7 +355,8 @@ function render(){
   document.getElementById("foot-links").innerHTML=
     `<a href="mailto:enrique.prada@uab.cat">enrique.prada@uab.cat</a>`+
     `<a href="https://scholar.google.com/citations?user=1OuVxqwAAAAJ" target="_blank" rel="noopener">Google Scholar</a>`+
-    `<a href="https://orcid.org/0000-0002-1116-3097" target="_blank" rel="noopener">ORCID</a>`;
+    `<a href="https://orcid.org/0000-0002-1116-3097" target="_blank" rel="noopener">ORCID</a>`+
+    `<a href="https://portalrecerca.uab.cat/${lang==="es"?"es":"en"}/persons/enrique-prada-gonzalez/" target="_blank" rel="noopener">${lang==="es"?"Perfil UAB":"UAB profile"}</a>`;
 }
 document.querySelectorAll(".lang button").forEach(btn=>{btn.onclick=()=>{lang=btn.dataset.lang;
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang?"true":"false"));render();};});
