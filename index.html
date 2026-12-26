@@ -71,6 +71,7 @@
   .pub .pauth{color:var(--ink-soft);font-size:15px}
   .pub a{color:var(--accent);text-decoration:none;font-family:var(--mono);font-size:12px}
   .pub a:hover{text-decoration:underline}
+  .pub .pauth a{font-family:inherit;font-size:inherit}
   .wp{padding:13px 0;border-top:1px solid var(--line)}
   .wp:first-of-type{border-top:none}
   .wp .wt{font-weight:600}
@@ -179,6 +180,8 @@ const PUB={
   fact:{yr:"2023",title:"Fact or Fiction: An experiment on how information sources and message framing influence vaccine risk perception.",venue:"El Profesional de la Información.",doi:"https://doi.org/10.3145/epi.2023.sep.10"},
   debate:{yr:"2023",title:"Public Debate about Vaccines in the Midst of the Covid-19 Pandemic: A Qualitative Content Analysis in Twitter.",venue:"Vaccine, 41(20), 3196–3203.",doi:"https://doi.org/10.1016/j.vaccine.2023.03.068"}
 };
+const EH='<a href="https://www.enriquehernandez.eu/" target="_blank" rel="noopener">E. Hernández</a>';
+const SF='<a href="https://www.sergiferrer.org/" target="_blank" rel="noopener">S. Ferrer</a>';
 function P(k,auth){return Object.assign({auth:auth},PUB[k]);}
 const C={
   es:{code:"es",nav:{bio:"Bio",research:"Investigación",teaching:"Docencia",cv:"CV",outreach:"Divulgación"},
@@ -198,9 +201,9 @@ const C={
         {t:"split",
           left:[
             {t:"subhead",v:"Publicaciones"},
-            {t:"pubs",v:[P("winners","con D. Tomic, S. Ferrer y E. Hernández."),P("value","con S. Ferrer, E. Hernández y D. Tomic.")]},
+            {t:"pubs",v:[P("winners",`con D. Tomic, ${SF} y ${EH}.`),P("value",`con ${SF}, ${EH} y D. Tomic.`)]},
             {t:"subhead",v:"Working papers"},
-            {t:"wps",v:[{wt:"Disputing Democracy: Asymmetric Polarization and Authoritarianism in Party Systems.",wa:"",st:"review"},{wt:"The Boundaries of Dissent: Understanding Public Willingness to Curtail the Right to Protest.",wa:"con E. Hernández, D. Tomic y S. Ferrer.",st:"review"},{wt:"The Party is Over: Exploring Public Support for Party Bans.",wa:"",st:"review"},{wt:"The Electoral Appeal of Democratic Defense Strategies.",wa:""},{wt:"The Emergence and Contours of the Democratic Divide in Europe.",wa:""}]},
+            {t:"wps",v:[{wt:"Disputing Democracy: Asymmetric Polarization and Authoritarianism in Party Systems.",wa:"",st:"review"},{wt:"The Boundaries of Dissent: Understanding Public Willingness to Curtail the Right to Protest.",wa:"con E. Hernández, D. Tomic y S. Ferrer.",st:"review"},{wt:"The Party is Over: Exploring Public Support for Party Bans.",wa:"con E. Hernández y S. Ferrer.",st:"review"},{wt:"The Electoral Appeal of Democratic Defense Strategies.",wa:""},{wt:"The Emergence and Contours of the Democratic Divide in Europe.",wa:""}]},
             {t:"subhead",v:"Publicaciones pasadas"},
             {t:"desc",v:"Publicaciones en las que colaboré como técnico de apoyo a la investigación antes de empezar mi doctorado."},
             {t:"pubs",v:[P("fact","con D. Catalán-Matamoros y A. Langbecker."),P("debate","con A. Langbecker y D. Catalán-Matamoros.")]}
@@ -263,9 +266,9 @@ const C={
         {t:"split",
           left:[
             {t:"subhead",v:"Publications"},
-            {t:"pubs",v:[P("winners","with D. Tomic, S. Ferrer, and E. Hernández."),P("value","with S. Ferrer, E. Hernández, and D. Tomic.")]},
+            {t:"pubs",v:[P("winners",`with D. Tomic, ${SF}, and ${EH}.`),P("value",`with ${SF}, ${EH}, and D. Tomic.`)]},
             {t:"subhead",v:"Working papers"},
-            {t:"wps",v:[{wt:"Disputing Democracy: Asymmetric Polarization and Authoritarianism in Party Systems.",wa:"",st:"review"},{wt:"The Boundaries of Dissent: Understanding Public Willingness to Curtail the Right to Protest.",wa:"with E. Hernández, D. Tomic, and S. Ferrer.",st:"review"},{wt:"The Party is Over: Exploring Public Support for Party Bans.",wa:"",st:"review"},{wt:"The Electoral Appeal of Democratic Defense Strategies.",wa:""},{wt:"The Emergence and Contours of the Democratic Divide in Europe.",wa:""}]},
+            {t:"wps",v:[{wt:"Disputing Democracy: Asymmetric Polarization and Authoritarianism in Party Systems.",wa:"",st:"review"},{wt:"The Boundaries of Dissent: Understanding Public Willingness to Curtail the Right to Protest.",wa:"with E. Hernández, D. Tomic, and S. Ferrer.",st:"review"},{wt:"The Party is Over: Exploring Public Support for Party Bans.",wa:"with E. Hernández and S. Ferrer.",st:"review"},{wt:"The Electoral Appeal of Democratic Defense Strategies.",wa:""},{wt:"The Emergence and Contours of the Democratic Divide in Europe.",wa:""}]},
             {t:"subhead",v:"Earlier publications"},
             {t:"desc",v:"Publications I contributed to as a Research Assistant before starting my PhD."},
             {t:"pubs",v:[P("fact","with D. Catalán-Matamoros and A. Langbecker."),P("debate","with A. Langbecker and D. Catalán-Matamoros.")]}
